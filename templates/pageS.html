@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" class="page-s-zoom">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,6 +7,7 @@
     <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=64" />
     <style>
+        html.page-s-zoom { zoom: 1.2; }
         .pageS-wrap { padding: 0 16px 40px; max-width: 1100px; }
         .pageS-form {
             display: grid; grid-template-columns: 220px 1fr auto; gap: 10px;

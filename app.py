@@ -18,7 +18,7 @@ import uuid
 from collections import OrderedDict
 from typing import Any, Dict
 
-from flask import Flask, jsonify, render_template, abort, request, send_from_directory, make_response
+from flask import Flask, jsonify, render_template, abort, request, send_from_directory, make_response, redirect, url_for
 
 from db import (
     CONCEPT_PATH_SEP,
@@ -316,8 +316,8 @@ def serialize_secondary(name, secondary):
 
 @app.route("/")
 def index():
-    """首页：多股票批量搜索"""
-    return render_template("pageF.html")
+    """默认打开：短语页。"""
+    return redirect(url_for("page_s"))
 
 
 @app.route("/pageA")
