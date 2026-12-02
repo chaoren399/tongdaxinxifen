@@ -1445,7 +1445,7 @@ def api_pageR_set_cells_style():
 
 @app.route("/pageS")
 def page_s():
-    """页面 S：词语解释（术语词典）。"""
+    """短语：词语解释（术语词典）。"""
     from db import ensure_terms_table, list_terms
     ensure_terms_table()
     terms = list_terms()
