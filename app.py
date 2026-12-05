@@ -317,7 +317,8 @@ def serialize_secondary(name, secondary):
 @app.route("/")
 def index():
     """默认打开：短语页。"""
-    return redirect(url_for("page_s"))
+    # return redirect(url_for("page_s"))
+    return render_template("pageF.html")
 
 
 @app.route("/pageA")
