@@ -314,6 +314,7 @@ def serialize_secondary(name, secondary):
 
 # ============== 页面 ==============
 
+@app.route("/pageF")
 @app.route("/")
 def index():
     """默认打开：短语页。"""
