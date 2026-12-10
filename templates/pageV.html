@@ -300,6 +300,7 @@
         .nv-crop-cancel { background: #6b7280; }
         .nv-crop-cancel:hover { background: #4b5563; }
     </style>
+    <script src="{{ url_for('static', filename='pageU_singleton.js?v=1') }}"></script>
 </head>
 <body class="page-v">
     <main class="container">
@@ -333,7 +334,7 @@
                 <span class="nv-sep"></span>
                 <button type="button" class="nv-tool" data-del-below title="删除光标所在标题下方的全部内容（标题本身保留）">删后</button>
                 <span class="nv-sep"></span>
-                <a class="nv-tool-link" href="{{ url_for('page_u') }}" target="_blank" rel="noopener" title="在新标签页打开复盘页面">复盘</a>
+                <a class="nv-tool-link" href="{{ url_for('page_u') }}" target="pageU" title="在复盘标签页中打开">复盘</a>
             </div>
             <div class="nv-editor" id="nvEditor" contenteditable="true"
                  data-placeholder="正文…（Ctrl+V 粘贴截图；单击图片选中后可 Ctrl+X 剪切，双击图片可裁剪/删除；Ctrl+S 保存）"></div>

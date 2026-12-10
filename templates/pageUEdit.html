@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>复盘 · 编辑「{{ review.title }}」</title>
-    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}" />
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon-f.svg') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=66" />
     <style>
         /* 复盘编辑页：层级大表（1 级 / 2 级 … + 要点），交互对齐概念编辑页 */
@@ -302,6 +302,7 @@
         }
         .ue-modal-tip { margin: 8px 0 0; font-size: 12px; color: #9ca3af; }
     </style>
+    <script src="{{ url_for('static', filename='pageU_singleton.js?v=1') }}"></script>
 </head>
 <body class="page-u">
     <main class="container">

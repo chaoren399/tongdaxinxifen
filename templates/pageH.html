@@ -124,6 +124,7 @@
             box-shadow: 0 0 0 2px #fde68a;
         }
     </style>
+    <script src="{{ url_for('static', filename='pageU_singleton.js?v=1') }}"></script>
 </head>
 <body>
     <header class="topbar topbar-pageF">
@@ -139,7 +140,7 @@
             <a href="{{ url_for('page_w') }}">高度</a>
             <a href="{{ url_for('page_s') }}">短语</a>
             <a href="{{ url_for('page_t') }}">页面 T</a>
-            <a href="{{ url_for('page_u') }}">复盘</a>
+            <a href="{{ url_for('page_u') }}" target="pageU">复盘</a>
             <a href="{{ url_for('page_v') }}" target="_blank" rel="noopener">笔记</a>
         </nav>
     </header>

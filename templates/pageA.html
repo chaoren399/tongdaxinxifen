@@ -6,6 +6,7 @@
     <title>A · 一级 {{stats.primary}} / 二级 {{stats.secondary}} / 股票 {{stats.stocks}}</title>
     <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='favicon.svg') }}" />
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script src="{{ url_for('static', filename='pageU_singleton.js?v=1') }}"></script>
 </head>
 <body>
     <header class="topbar topbar-pageF">
@@ -21,7 +22,7 @@
             <a href="{{ url_for('page_w') }}">高度</a>
             <a href="{{ url_for('page_s') }}">短语</a>
             <a href="{{ url_for('page_t') }}">页面 T</a>
-            <a href="{{ url_for('page_u') }}">复盘</a>
+            <a href="{{ url_for('page_u') }}" target="pageU">复盘</a>
             <a href="{{ url_for('page_v') }}" target="_blank" rel="noopener">笔记</a>
         </nav>
     </header>

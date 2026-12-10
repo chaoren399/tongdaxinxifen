@@ -91,6 +91,7 @@
         .w-nav input[type="range"] { flex: 1 1 200px; min-width: 160px; accent-color: #2563eb; }
         .w-range-label { font-size: 12px; color: #6b7280; min-width: 210px; text-align: right; }
     </style>
+    <script src="{{ url_for('static', filename='pageU_singleton.js?v=1') }}"></script>
 </head>
 <body class="page-w">
     <header class="topbar topbar-pageF">
@@ -106,7 +107,7 @@
             <a class="active" href="{{ url_for('page_w') }}">高度</a>
             <a href="{{ url_for('page_s') }}">短语</a>
             <a href="{{ url_for('page_t') }}">页面 T</a>
-            <a href="{{ url_for('page_u') }}">复盘</a>
+            <a href="{{ url_for('page_u') }}" target="pageU">复盘</a>
             <a href="{{ url_for('page_v') }}" target="_blank" rel="noopener">笔记</a>
         </nav>
     </header>
